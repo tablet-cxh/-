@@ -1,0 +1,16 @@
+﻿form{
+	width: 55%;
+	margin: 0 auto;
+	text-align: left;
+	line-height: 28px;
+}
+fieldset{
+	background: rgba(255, 255, 255, 0.6);
+	padding: 20px;
+}
+legend{
+	font-weight: bold;
+}
+span{
+	color: red;
+}

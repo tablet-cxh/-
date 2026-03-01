@@ -1,0 +1,36 @@
+﻿.ms-ex{
+    padding: 10px;
+    height: 500px;
+    width: 1010px;
+    border: 1px solid #999;
+    margin-top: 40px;
+    margin-right: auto;
+    margin-bottom: 14px;
+    margin-left: auto;
+    background-color: rgba(205,133,63,0.9);
+    border-radius: 5px;
+}
+.scroll{
+    height: 490px;
+    width: 1000px;
+    margin-right: auto;
+    background-color: rgba(0,0,0,0.9);
+    position: relative;
+    overflow: hidden;
+    margin-top: 5px;
+    margin-bottom: auto;
+    margin-left: auto;
+    border-radius: 8px;
+}
+.ms-exhibition{
+    text-indent: 0.5em;
+    font-weight: bold;
+    font-size: 40px;
+    color: #fff;
+}
+.scroll p{
+    text-indent: 2em;
+    font-weight: bold;
+    font-size: large;
+    color: #fff;
+}
