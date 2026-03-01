@@ -1,0 +1,103 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="CXH">
+    <title>个人主页</title>
+    <link rel="stylesheet" type="text/css" href="css/index.css">
+    <link rel="stylesheet" type="text/css" href="css/form.css">
+    <link rel="stylesheet" type="text/css" href="css/botton.css">
+</head>
+<body>
+    <div class="menus">
+        <div class="avatar"><img src="image/tou.jpg" class="tou"></div>
+        <h1>个人博客</h1>
+        <ul>
+            <div class="bg"></div>
+            <li><span id="text"><a href="index.html" target="_self">首页</a></span></li>
+            <li><span id="text"><a href="HTMLPage1.html" target="_self">游戏</a></span></li>
+            <li><span id="text"><a href="HTMLPage2.html" target="_self">爱好</a></span></li>
+            <li><span id="text"><a href="HTMLPage3.html" target="_self">家乡</a></span></li>
+            <li><span id="text"><a href="HTMLPage4.html" target="_self">留言</a></span></li>
+        </ul>
+        <div class="clear"></div>
+    </div>
+
+	<br>
+    <form name="test" action="html/output.html" method="POST" onsubmit="return submitForm()" target="hiddenFrame">
+        <fieldset name="set1">
+		    <legend align="left">学生基本信息</legend>
+            学号：<input type="text" name="id" placeholder="2020123456" required>&nbsp;<span>*</span><br>
+            姓名：<input type="text" name="name" placeholder="张三" required>&nbsp;<span>*</span><br>
+            性别：<input type="radio" name="sex" value="male" required>男&nbsp;&nbsp;
+				  <input type="radio" name="sex" value="female">女&nbsp;<span>*</span><br>
+            年龄：<input type="number" name="age" max="25" min="16" value="20"><br>
+            年级：<select name="grade" size="1">
+                    <option value="2020">2020级</option>
+                    <option value="2021">2021级</option>
+                    <option value="2022">2022级</option>
+                    <option value="2023">2023级</option>
+                </select><br>
+            兴趣爱好：<input type="checkbox" name="fun" value="音乐">音乐
+					  <input type="checkbox" name="fun" value="读书">读书
+					  <input type="checkbox" name="fun" value="运动">运动
+					  <input type="checkbox" name="fun" value="编程">编程
+					  <input type="checkbox" name="fun" value="手工">手工
+					  <input type="checkbox" name="fun" value="绘画">绘画
+					  <input type="checkbox" name="fun" value="舞蹈">舞蹈
+        </fieldset>
+        <br>
+        <fieldset>
+			<legend align="left">课程学习情况</legend>
+			是否喜欢我的博客：<input type="radio" name="isLike" value="true">是&nbsp;&nbsp;&nbsp;&nbsp;
+				            <input type="radio" name="isLike" value="false">否<br>
+			喜欢的内容：<input type="checkbox" name="good" value="美观">美观样式
+					        <input type="checkbox" name="good" value="结构">结构布局
+					        <input type="checkbox" name="good" value="文案">文案
+					        <input type="checkbox" name="good" value="特效">细节特效
+			<br>
+			对我的评价：<input type="radio" name="evaluation" value="非常满意">非常满意&nbsp;&nbsp;&nbsp;&nbsp;
+				      <input type="radio" name="evaluation" value="满意">满意&nbsp;&nbsp;&nbsp;&nbsp;
+				      <input type="radio" name="evaluation" value="一般">一般<br>
+		</fieldset>
+		<br>
+        <fieldset>
+			<legend align="left">给我留言</legend>
+			<h5>你有什么想对我说的话？最好留下联系方式哦~~</h5>
+			<textarea name="message" rows="8" cols="90">	</textarea>
+		</fieldset>
+		<br>
+		<div class="container">
+			<button class="btn" type="submit">提交</button>
+			<button class="btn" type="reset">重置</button>
+		</div>
+    </form>
+    <iframe name="hiddenFrame" style="display:none;"></iframe>
+	<br>
+
+    <footer>
+        <div id="footer">
+            <a>个人版权</a>
+            <p>联系方式 -> QQ：2235767929 | 邮箱：cxhdw_51@126.com | 微信：cxh19819129985</p>
+        </div>
+    </footer>
+
+    <script src="js/background.js"></script>
+    <script src="js/submit.js"></script>
+</body>
+<script>
+    function submitForm(){
+        var id = document.test.id.value;
+        var grade = document.test.grade.value;
+        var ok = new RegExp("^("+grade+")[0-9]{6}$").test(id);
+
+        if(!ok){
+            alert("学号输入错误！");
+            return false;
+        }
+
+        alert("问卷提交成功！");
+        return true;
+    }
+</script>
+</html>
