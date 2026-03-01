@@ -1,0 +1,22 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="CXH">
+    <title>个人主页</title>
+    <link rel="stylesheet" type="text/css" href="../css/scense.css">
+</head>
+<body>
+    <img src="../image/zichuan.jpg">
+    <div class="main"></div>
+
+    <script src="../js/words.js"></script>
+</body>
+<script>
+    let str = "潭溪山位于山东省中部，泰沂山脉交汇之地。可游览面积9平方公里，有自然景观100余处，最高峰海拔867米。潭溪山不仅山色秀美，还具有深厚的历史文化资源。据史载，明昭阳太子曾在此避难读书，昭阳洞由此得名。唐赛儿曾在此屯兵起义，并留有点将台、三教祠、古碑、古庙等历史遗迹。"
+    let main = document.querySelector(".main")
+    let words = str.split("")
+
+    setInterval(write,50)
+</script>
+</html>
