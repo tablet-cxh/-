@@ -1,0 +1,100 @@
+﻿body{
+    margin: 0;
+    background-color: #f1f1f1;
+    width: auto;
+    padding: 0;
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+}
+h1{
+    text-align: left;
+    font-size: 50px;
+    font-weight: bold;
+    text-indent: 2em;
+    color: orange;
+    -webkit-text-stroke: 2px rgb(204,102,0);
+}
+p{
+    text-indent: 2em;
+    font-weight: lighter;
+    font-size: large;
+    color: #000;
+}
+.avatar{
+    position: absolute;
+    margin-left: 0;
+    top: 30px;
+    z-index: 1;
+}
+.avatar .tou{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid rgb(128,128,128);
+}
+#text{
+    background-color: rgba(255,255,255,0.5);
+    padding: 0 10px;
+    border-radius: 25px 5px;
+    font-weight: lighter;
+    color: red;
+    font-size: 1.2em;
+}
+#text:hover{
+    background-color: rgba(255,0,0,0.8);
+}
+.clear{
+    clear: both;
+}
+.menus{
+    width: 1100px;
+    margin-top: 0;
+    margin-right: auto;
+    margin-bottom: 0;
+    margin-left: auto;
+    height: 100px;
+}
+.menus ul{
+    width: 700px;
+    position: relative;
+    float: right;
+    margin-top: -20px;
+    font-style: italic;
+    border-bottom: 2px solid #ff5a5a;
+}
+.menus li{
+    float: left;
+    width: 100px;
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+    list-style: none;
+    cursor: pointer;
+    transition: all 0.5s;
+    font-size: 25px;
+}
+.menus li:nth-child(2){
+    color: #fff;
+}
+.menus .bg{
+    width: 100px;
+    height: 40px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: -1;
+    transition: all 0.5s;
+}
+#footer{
+    text-align: center;
+    vertical-align: middle;
+    height: 100px;
+    padding-top: 50px;
+    color: #FFF;
+    background-color: #333;
+}
+a{
+    text-decoration: none;
+    color: #fff;
+}

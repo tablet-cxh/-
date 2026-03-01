@@ -1,0 +1,33 @@
+﻿#text0{
+    background-color: rgba(255,255,255,0.5);
+    color: #000;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 24px;
+    font-weight: bold;
+}
+.ms-ex{
+    padding: 10px;
+    height: 400px;
+    width: 800px;
+    border: 1px solid #999;
+    margin-top: 40px;
+    margin-right: auto;
+    margin-bottom: 14px;
+    margin-left: auto;
+}
+.container{
+    margin-top: 15px;
+    display: flex;
+}
+.container .text{
+    text-align: left;
+    margin-left: 20px;
+    background-color: rgba(255,255,255,0.5);
+    color: #000;
+    padding: 10px;
+    border-radius: 10px;
+}
+.container .text p{
+    text-indent: 0;
+}
